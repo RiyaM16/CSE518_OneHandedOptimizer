@@ -1,0 +1,96 @@
+{
+  "ml": {
+    "cross_validation_train": {
+      "accuracy": 0.729903536977492,
+      "precision": 0.7676767676767676,
+      "recall": 0.6972477064220184,
+      "f1": 0.7307692307692307,
+      "confusion_matrix": [
+        [
+          226,
+          69
+        ],
+        [
+          99,
+          228
+        ]
+      ],
+      "n": 622,
+      "n_splits": 5
+    },
+    "held_out_all_elements": {
+      "accuracy": 0.845,
+      "precision": 0.8446601941747572,
+      "recall": 0.8529411764705882,
+      "f1": 0.848780487804878,
+      "confusion_matrix": [
+        [
+          82,
+          16
+        ],
+        [
+          15,
+          87
+        ]
+      ],
+      "n": 200
+    },
+    "held_out_interactive_elements": {
+      "accuracy": 0.8352941176470589,
+      "precision": 0.8333333333333334,
+      "recall": 0.8125,
+      "f1": 0.8227848101265823,
+      "confusion_matrix": [
+        [
+          77,
+          13
+        ],
+        [
+          15,
+          65
+        ]
+      ],
+      "n": 170
+    },
+    "baselines": {
+      "majority_class_accuracy": 0.51,
+      "keyword_heuristic_accuracy": 0.665
+    },
+    "feature_importance": {
+      "x": 0.10137859262812139,
+      "y": 0.12492578337940627,
+      "width": 0.20589557823422214,
+      "height": 0.059592286760756875,
+      "aspect_ratio": 0.045325172714373446,
+      "position_score": 0.10108061435934496,
+      "type_score": 0.002039413512273874,
+      "size_score": 0.041323256390022683,
+      "category_score": 0.31843930202147835
+    },
+    "train_time_s": 0.13821870100002798,
+    "n_train_elements": 622
+  },
+  "layout": {
+    "n_apps": 18,
+    "n_elements": 200,
+    "mean_all_before": 52.95813476084682,
+    "mean_all_after": 61.98158534099496,
+    "mean_freq_before": 57.890188037244684,
+    "mean_freq_after": 75.12367312813684,
+    "mean_rare_before": 48.802445591499804,
+    "mean_rare_after": 51.114369063410514,
+    "mean_freq_easy_before": 32.705026455026456,
+    "mean_freq_easy_after": 67.11640211640211,
+    "apps_improved_freq": 17,
+    "total_moves": 43,
+    "new_overlaps_total": 0,
+    "out_of_bounds_total": 0,
+    "mean_time_s": 0.004757449555559863,
+    "max_time_s": 0.009770393999929183,
+    "oracle_mean_freq_before": 57.890188037244684,
+    "oracle_mean_freq_after": 79.99335609540782,
+    "oracle_mean_freq_easy_after": 82.46693121693121,
+    "freq_gain": 17.23348509089216,
+    "oracle_freq_gain": 22.103168058163135
+  }
+}

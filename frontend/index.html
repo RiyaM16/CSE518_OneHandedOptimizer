@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-Handed Optimizer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>One-Handed Optimizer</h1>
+  <p>Fitts' Law reachability + ML priority prediction &rarr; layout recommendations for thumb use</p>
+</header>
+
+<main>
+  <section class="panel" id="input-panel">
+    <h2>1. Input</h2>
+
+    <label>Load a sample app
+      <select id="sample-select"><option value="">- choose -</option></select>
+    </label>
+
+    <label>Screenshot (optional, PNG/JPG)
+      <input type="file" id="file-input" accept="image/*">
+    </label>
+
+    <div class="row">
+      <label>Width px <input type="number" id="dev-w" value="1080" min="100"></label>
+      <label>Height px <input type="number" id="dev-h" value="2400" min="100"></label>
+    </div>
+    <div class="row">
+      <label>Hand
+        <select id="hand"><option value="right">Right</option><option value="left">Left</option></select>
+      </label>
+      <label>App category
+        <select id="category">
+          <option value="">(none)</option><option>email</option><option>social</option><option>maps</option>
+          <option>music</option><option>video</option><option>banking</option><option>messaging</option>
+          <option>productivity</option><option>shopping</option><option>transport</option>
+        </select>
+      </label>
+    </div>
+
+    <label>Elements JSON
+      <textarea id="json-input" rows="12" spellcheck="false"
+        placeholder='{"elements":[{"id":"compose","x":900,"y":2200,"width":150,"height":100,"type":"button","label":"Compose"}]}'></textarea>
+    </label>
+    <p class="hint">Types: button, icon, input, tab (movable) &middot; list, image, text (background).
+      Optional per element: <code>"locked": true</code>, <code>"priority": 0.9</code> (manual override).</p>
+
+    <div id="annot" hidden>
+      <h3>Annotate screenshot</h3>
+      <p class="hint">Drag a box on the image; it is added with the label/type below.</p>
+      <div class="row">
+        <label>Label <input type="text" id="annot-label" value="Button"></label>
+        <label>Type
+          <select id="annot-type"><option>button</option><option>icon</option><option>input</option>
+            <option>tab</option><option>list</option><option>image</option><option>text</option></select>
+        </label>
+      </div>
+      <canvas id="annot-canvas"></canvas>
+    </div>
+
+    <div class="buttons">
+      <button id="btn-analyze" class="primary">Analyze &rarr;</button>
+      <button id="btn-pdf" disabled>Download PDF report</button>
+      <button id="btn-json" disabled>Export JSON</button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+
+  <section class="panel" id="results" hidden>
+    <h2>2. Results</h2>
+    <div id="warnings"></div>
+    <div id="cards" class="cards"></div>
+    <div class="compare">
+      <figure><img id="img-before" alt="Original layout with reachability heatmap"></figure>
+      <figure><img id="img-after" alt="Optimized layout with reachability heatmap"></figure>
+    </div>
+    <p class="hint" id="result-legend">Blue = thumb reach (darker = easier). Box colour: red = rarely used, green = frequently used.
+      Dashed boxes and arrows show recommended moves.</p>
+
+    <h3>Recommendations</h3>
+    <ul id="recs"></ul>
+
+    <h3>Element scores</h3>
+    <table id="elements-table">
+      <thead><tr><th>Element</th><th>Type</th><th>P(frequent)</th><th>Reach before</th><th>Reach after</th><th>Status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

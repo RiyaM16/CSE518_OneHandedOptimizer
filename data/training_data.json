@@ -1,0 +1,6822 @@
+[
+ {
+  "app": "synthetic_00",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 347,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 11,
+    "y": 2363,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 247,
+    "y": 2359,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 483,
+    "y": 2369,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 719,
+    "y": 2364,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 954,
+    "y": 2373,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "create",
+    "label": "Create",
+    "type": "button",
+    "x": 876,
+    "y": 2131,
+    "width": 235,
+    "height": 153
+   },
+   {
+    "id": "continue",
+    "label": "Continue",
+    "type": "button",
+    "x": 47,
+    "y": 1618,
+    "width": 1084,
+    "height": 140
+   },
+   {
+    "id": "schedule",
+    "label": "Schedule",
+    "type": "button",
+    "x": 47,
+    "y": 1426,
+    "width": 530,
+    "height": 127
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_01",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "music",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 223,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 7,
+    "y": 1479,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 187,
+    "y": 1478,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 367,
+    "y": 1490,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 547,
+    "y": 1476,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "new_chat",
+    "label": "New chat",
+    "type": "button",
+    "x": 28,
+    "y": 1338,
+    "width": 144,
+    "height": 96
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 619,
+    "y": 74,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 540,
+    "y": 82,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   },
+   {
+    "id": "following",
+    "label": "Following",
+    "type": "tab",
+    "x": 7,
+    "y": 174,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 187,
+    "y": 171,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 367,
+    "y": 170,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "chats",
+    "label": "Chats",
+    "type": "tab",
+    "x": 547,
+    "y": 166,
+    "width": 165,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_02",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 293,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "library",
+    "label": "Library",
+    "type": "tab",
+    "x": 10,
+    "y": 2239,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 370,
+    "y": 2227,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 730,
+    "y": 2217,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "add_task",
+    "label": "Add task",
+    "type": "button",
+    "x": 43,
+    "y": 2018,
+    "width": 216,
+    "height": 144
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 144,
+    "width": 756,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_03",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "video",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 307,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 11,
+    "y": 2372,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 306,
+    "y": 2375,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 601,
+    "y": 2377,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 896,
+    "y": 2358,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 1013,
+    "y": 117,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 884,
+    "y": 120,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "messages_2",
+    "label": "Messages",
+    "type": "icon",
+    "x": 754,
+    "y": 117,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "filter",
+    "label": "Filter",
+    "type": "icon",
+    "x": 624,
+    "y": 109,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 58,
+    "y": 1386,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 294,
+    "y": 1386,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 530,
+    "y": 1386,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 766,
+    "y": 1386,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "book",
+    "label": "Book",
+    "type": "button",
+    "x": 47,
+    "y": 1925,
+    "width": 1084,
+    "height": 140
+   },
+   {
+    "id": "add_money",
+    "label": "Add money",
+    "type": "button",
+    "x": 47,
+    "y": 1734,
+    "width": 530,
+    "height": 127
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_04",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "shopping",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 290,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 928,
+    "y": 121,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 810,
+    "y": 105,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 691,
+    "y": 109,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 572,
+    "y": 102,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "send_money",
+    "label": "Send money",
+    "type": "button",
+    "x": 43,
+    "y": 1807,
+    "width": 993,
+    "height": 132
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_05",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "banking",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 381,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 1013,
+    "y": 138,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "filter",
+    "label": "Filter",
+    "type": "icon",
+    "x": 884,
+    "y": 119,
+    "width": 106,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_06",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 347,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 928,
+    "y": 128,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 810,
+    "y": 124,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 691,
+    "y": 123,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "filter",
+    "label": "Filter",
+    "type": "icon",
+    "x": 572,
+    "y": 113,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 1759,
+    "width": 993,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_07",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 369,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 11,
+    "y": 2360,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 306,
+    "y": 2357,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 601,
+    "y": 2386,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 896,
+    "y": 2376,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 1924,
+    "width": 1084,
+    "height": 102
+   },
+   {
+    "id": "updates_2",
+    "label": "Updates",
+    "type": "tab",
+    "x": 11,
+    "y": 281,
+    "width": 369,
+    "height": 102
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 404,
+    "y": 259,
+    "width": 369,
+    "height": 102
+   },
+   {
+    "id": "starred",
+    "label": "Starred",
+    "type": "tab",
+    "x": 797,
+    "y": 270,
+    "width": 369,
+    "height": 102
+   },
+   {
+    "id": "play",
+    "label": "Play",
+    "type": "button",
+    "x": 47,
+    "y": 1759,
+    "width": 1084,
+    "height": 140
+   },
+   {
+    "id": "withdraw",
+    "label": "Withdraw",
+    "type": "button",
+    "x": 47,
+    "y": 1567,
+    "width": 530,
+    "height": 127
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_08",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 227,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 7,
+    "y": 1492,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 151,
+    "y": 1476,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 295,
+    "y": 1478,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 439,
+    "y": 1476,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 583,
+    "y": 1477,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 619,
+    "y": 78,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 540,
+    "y": 76,
+    "width": 64,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_09",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 349,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 11,
+    "y": 2363,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "library",
+    "label": "Library",
+    "type": "tab",
+    "x": 306,
+    "y": 2365,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 601,
+    "y": 2360,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 896,
+    "y": 2380,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 1013,
+    "y": 139,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "profile_2",
+    "label": "Profile",
+    "type": "icon",
+    "x": 884,
+    "y": 110,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 754,
+    "y": 138,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   },
+   {
+    "id": "add_to_cart",
+    "label": "Add to cart",
+    "type": "button",
+    "x": 47,
+    "y": 2168,
+    "width": 1084,
+    "height": 140
+   },
+   {
+    "id": "withdraw",
+    "label": "Withdraw",
+    "type": "button",
+    "x": 47,
+    "y": 1977,
+    "width": 530,
+    "height": 127
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_10",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 296,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 10,
+    "y": 2224,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 370,
+    "y": 2239,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 730,
+    "y": 2236,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "new_post",
+    "label": "New post",
+    "type": "button",
+    "x": 821,
+    "y": 1979,
+    "width": 216,
+    "height": 144
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 928,
+    "y": 128,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 810,
+    "y": 105,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 691,
+    "y": 96,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 144,
+    "width": 756,
+    "height": 96
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 54,
+    "y": 1427,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 270,
+    "y": 1427,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 486,
+    "y": 1427,
+    "width": 162,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_11",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 357,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 11,
+    "y": 2357,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 306,
+    "y": 2372,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 601,
+    "y": 2386,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 896,
+    "y": 2372,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "new_chat",
+    "label": "New chat",
+    "type": "button",
+    "x": 918,
+    "y": 2096,
+    "width": 235,
+    "height": 153
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 1013,
+    "y": 139,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 884,
+    "y": 115,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "settings_2",
+    "label": "Settings",
+    "type": "icon",
+    "x": 754,
+    "y": 134,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 58,
+    "y": 1328,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 294,
+    "y": 1328,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 530,
+    "y": 1328,
+    "width": 176,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_12",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "banking",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 405,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 1013,
+    "y": 102,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 884,
+    "y": 116,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 754,
+    "y": 120,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "for_you",
+    "label": "For you",
+    "type": "tab",
+    "x": 11,
+    "y": 247,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "following",
+    "label": "Following",
+    "type": "tab",
+    "x": 306,
+    "y": 263,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 601,
+    "y": 244,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "video",
+    "label": "Video",
+    "type": "tab",
+    "x": 896,
+    "y": 243,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 58,
+    "y": 1748,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 294,
+    "y": 1748,
+    "width": 176,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_13",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "messaging",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 238,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "create",
+    "label": "Create",
+    "type": "button",
+    "x": 590,
+    "y": 90,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 619,
+    "y": 83,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "filter",
+    "label": "Filter",
+    "type": "icon",
+    "x": 540,
+    "y": 81,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 36,
+    "y": 1229,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 180,
+    "y": 1229,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_14",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 383,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 11,
+    "y": 2364,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 247,
+    "y": 2358,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 483,
+    "y": 2364,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 719,
+    "y": 2379,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "library",
+    "label": "Library",
+    "type": "tab",
+    "x": 954,
+    "y": 2362,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_15",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 192,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 7,
+    "y": 1480,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 187,
+    "y": 1485,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 367,
+    "y": 1484,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "library",
+    "label": "Library",
+    "type": "tab",
+    "x": 547,
+    "y": 1484,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "create",
+    "label": "Create",
+    "type": "button",
+    "x": 567,
+    "y": 1368,
+    "width": 144,
+    "height": 96
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 619,
+    "y": 87,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 540,
+    "y": 73,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 460,
+    "y": 85,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "chats",
+    "label": "Chats",
+    "type": "tab",
+    "x": 7,
+    "y": 160,
+    "width": 345,
+    "height": 64
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 367,
+    "y": 163,
+    "width": 345,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_16",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "banking",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 345,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 11,
+    "y": 2382,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 306,
+    "y": 2360,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 601,
+    "y": 2385,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 896,
+    "y": 2378,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 1013,
+    "y": 140,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 884,
+    "y": 124,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 754,
+    "y": 116,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   },
+   {
+    "id": "for_you",
+    "label": "For you",
+    "type": "tab",
+    "x": 11,
+    "y": 275,
+    "width": 565,
+    "height": 102
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 601,
+    "y": 250,
+    "width": 565,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_17",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "messaging",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 220,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 7,
+    "y": 1478,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 151,
+    "y": 1483,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 295,
+    "y": 1480,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 439,
+    "y": 1480,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 583,
+    "y": 1489,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 619,
+    "y": 77,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 540,
+    "y": 73,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 7,
+    "y": 181,
+    "width": 225,
+    "height": 64
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 247,
+    "y": 183,
+    "width": 225,
+    "height": 64
+   },
+   {
+    "id": "all",
+    "label": "All",
+    "type": "tab",
+    "x": 487,
+    "y": 166,
+    "width": 225,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 36,
+    "y": 878,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 180,
+    "y": 878,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_18",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "shopping",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 225,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 7,
+    "y": 1479,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 247,
+    "y": 1482,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 487,
+    "y": 1483,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 619,
+    "y": 74,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 540,
+    "y": 82,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "continue",
+    "label": "Continue",
+    "type": "button",
+    "x": 28,
+    "y": 1171,
+    "width": 662,
+    "height": 88
+   },
+   {
+    "id": "redeem",
+    "label": "Redeem",
+    "type": "button",
+    "x": 28,
+    "y": 1051,
+    "width": 324,
+    "height": 80
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_19",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 363,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "library",
+    "label": "Library",
+    "type": "tab",
+    "x": 11,
+    "y": 2378,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 404,
+    "y": 2386,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 797,
+    "y": 2375,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 1013,
+    "y": 113,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 884,
+    "y": 138,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 58,
+    "y": 1739,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 294,
+    "y": 1739,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 530,
+    "y": 1739,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "upvote",
+    "label": "Upvote",
+    "type": "icon",
+    "x": 766,
+    "y": 1739,
+    "width": 176,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_20",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "messaging",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 251,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 7,
+    "y": 1488,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 247,
+    "y": 1479,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 487,
+    "y": 1490,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 619,
+    "y": 71,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 540,
+    "y": 83,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 36,
+    "y": 986,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 180,
+    "y": 986,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 324,
+    "y": 986,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 468,
+    "y": 986,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_21",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 255,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "new_post",
+    "label": "New post",
+    "type": "button",
+    "x": 548,
+    "y": 1316,
+    "width": 144,
+    "height": 96
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 619,
+    "y": 68,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 540,
+    "y": 64,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 460,
+    "y": 70,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 381,
+    "y": 72,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "video",
+    "label": "Video",
+    "type": "tab",
+    "x": 7,
+    "y": 176,
+    "width": 345,
+    "height": 64
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 367,
+    "y": 161,
+    "width": 345,
+    "height": 64
+   },
+   {
+    "id": "play",
+    "label": "Play",
+    "type": "button",
+    "x": 28,
+    "y": 1149,
+    "width": 662,
+    "height": 88
+   },
+   {
+    "id": "redeem",
+    "label": "Redeem",
+    "type": "button",
+    "x": 28,
+    "y": 1029,
+    "width": 324,
+    "height": 80
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_22",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "video",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 306,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 10,
+    "y": 2214,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 226,
+    "y": 2234,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 442,
+    "y": 2232,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 658,
+    "y": 2239,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 874,
+    "y": 2221,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 928,
+    "y": 113,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 810,
+    "y": 130,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 691,
+    "y": 130,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 572,
+    "y": 109,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 144,
+    "width": 756,
+    "height": 96
+   },
+   {
+    "id": "continue",
+    "label": "Continue",
+    "type": "button",
+    "x": 43,
+    "y": 1998,
+    "width": 993,
+    "height": 132
+   },
+   {
+    "id": "deposit",
+    "label": "Deposit",
+    "type": "button",
+    "x": 43,
+    "y": 1818,
+    "width": 486,
+    "height": 120
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_23",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 407,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 11,
+    "y": 2371,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 404,
+    "y": 2378,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 797,
+    "y": 2370,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "new_chat",
+    "label": "New chat",
+    "type": "button",
+    "x": 923,
+    "y": 2061,
+    "width": 235,
+    "height": 153
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 1013,
+    "y": 123,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "profile_2",
+    "label": "Profile",
+    "type": "icon",
+    "x": 884,
+    "y": 116,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 754,
+    "y": 130,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "filter",
+    "label": "Filter",
+    "type": "icon",
+    "x": 624,
+    "y": 109,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 11,
+    "y": 255,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 306,
+    "y": 255,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "following",
+    "label": "Following",
+    "type": "tab",
+    "x": 601,
+    "y": 269,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "starred",
+    "label": "Starred",
+    "type": "tab",
+    "x": 896,
+    "y": 276,
+    "width": 271,
+    "height": 102
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 58,
+    "y": 1617,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 294,
+    "y": 1617,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 530,
+    "y": 1617,
+    "width": 176,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_24",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "banking",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 205,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 7,
+    "y": 1475,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 247,
+    "y": 1489,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 487,
+    "y": 1492,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "messages_2",
+    "label": "Messages",
+    "type": "icon",
+    "x": 619,
+    "y": 78,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 540,
+    "y": 65,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 460,
+    "y": 64,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_25",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "video",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 359,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "compose",
+    "label": "Compose",
+    "type": "button",
+    "x": 43,
+    "y": 2039,
+    "width": 216,
+    "height": 144
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 928,
+    "y": 103,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 810,
+    "y": 96,
+    "width": 97,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_26",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 233,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "create",
+    "label": "Create",
+    "type": "button",
+    "x": 28,
+    "y": 1338,
+    "width": 144,
+    "height": 96
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 619,
+    "y": 68,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 540,
+    "y": 65,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 460,
+    "y": 73,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "continue",
+    "label": "Continue",
+    "type": "button",
+    "x": 28,
+    "y": 1337,
+    "width": 662,
+    "height": 88
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_27",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "music",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 347,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 10,
+    "y": 2219,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 370,
+    "y": 2224,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 730,
+    "y": 2227,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "compose",
+    "label": "Compose",
+    "type": "button",
+    "x": 851,
+    "y": 2033,
+    "width": 216,
+    "height": 144
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 928,
+    "y": 110,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 810,
+    "y": 112,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 691,
+    "y": 126,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 572,
+    "y": 124,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 54,
+    "y": 1494,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 270,
+    "y": 1494,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 486,
+    "y": 1494,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "buy_now",
+    "label": "Buy now",
+    "type": "button",
+    "x": 43,
+    "y": 2031,
+    "width": 993,
+    "height": 132
+   },
+   {
+    "id": "redeem",
+    "label": "Redeem",
+    "type": "button",
+    "x": 43,
+    "y": 1851,
+    "width": 486,
+    "height": 120
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_28",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "banking",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 241,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 7,
+    "y": 1493,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 247,
+    "y": 1477,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 487,
+    "y": 1491,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 619,
+    "y": 87,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 540,
+    "y": 75,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 36,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 180,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "upvote",
+    "label": "Upvote",
+    "type": "icon",
+    "x": 324,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 468,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "book",
+    "label": "Book",
+    "type": "button",
+    "x": 28,
+    "y": 1318,
+    "width": 662,
+    "height": 88
+   },
+   {
+    "id": "redeem",
+    "label": "Redeem",
+    "type": "button",
+    "x": 28,
+    "y": 1198,
+    "width": 324,
+    "height": 80
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_29",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 387,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 11,
+    "y": 2372,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 247,
+    "y": 2377,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 483,
+    "y": 2384,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "library",
+    "label": "Library",
+    "type": "tab",
+    "x": 719,
+    "y": 2364,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 954,
+    "y": 2373,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 1013,
+    "y": 124,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 884,
+    "y": 116,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 754,
+    "y": 131,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 58,
+    "y": 1942,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 294,
+    "y": 1942,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 530,
+    "y": 1942,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 766,
+    "y": 1942,
+    "width": 176,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_30",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "banking",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 226,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 7,
+    "y": 1491,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 187,
+    "y": 1478,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 367,
+    "y": 1475,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 547,
+    "y": 1490,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "messages_2",
+    "label": "Messages",
+    "type": "icon",
+    "x": 619,
+    "y": 84,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "notifications_2",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 540,
+    "y": 82,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 7,
+    "y": 181,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 187,
+    "y": 175,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "all",
+    "label": "All",
+    "type": "tab",
+    "x": 367,
+    "y": 159,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 547,
+    "y": 180,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 36,
+    "y": 871,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "upvote",
+    "label": "Upvote",
+    "type": "icon",
+    "x": 180,
+    "y": 871,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 324,
+    "y": 871,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 468,
+    "y": 871,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_31",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "email",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 216,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 7,
+    "y": 1494,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 187,
+    "y": 1480,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 367,
+    "y": 1487,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 547,
+    "y": 1477,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 7,
+    "y": 173,
+    "width": 345,
+    "height": 64
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 367,
+    "y": 173,
+    "width": 345,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_32",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "music",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 252,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 7,
+    "y": 1479,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 187,
+    "y": 1492,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 367,
+    "y": 1487,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 547,
+    "y": 1488,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 1196,
+    "width": 662,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 36,
+    "y": 975,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 180,
+    "y": 975,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "upvote",
+    "label": "Upvote",
+    "type": "icon",
+    "x": 324,
+    "y": 975,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 468,
+    "y": 975,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_33",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "email",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 236,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 7,
+    "y": 1493,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 247,
+    "y": 1485,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 487,
+    "y": 1487,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 619,
+    "y": 68,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 540,
+    "y": 64,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 460,
+    "y": 86,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "filter",
+    "label": "Filter",
+    "type": "icon",
+    "x": 381,
+    "y": 85,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 7,
+    "y": 155,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "all",
+    "label": "All",
+    "type": "tab",
+    "x": 187,
+    "y": 176,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "following",
+    "label": "Following",
+    "type": "tab",
+    "x": 367,
+    "y": 158,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 547,
+    "y": 162,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 36,
+    "y": 1216,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 180,
+    "y": 1216,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "continue",
+    "label": "Continue",
+    "type": "button",
+    "x": 28,
+    "y": 1107,
+    "width": 662,
+    "height": 88
+   },
+   {
+    "id": "redeem",
+    "label": "Redeem",
+    "type": "button",
+    "x": 28,
+    "y": 987,
+    "width": 324,
+    "height": 80
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_34",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "email",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 321,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 10,
+    "y": 2220,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 226,
+    "y": 2239,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 442,
+    "y": 2220,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 658,
+    "y": 2218,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 874,
+    "y": 2232,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 928,
+    "y": 118,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 810,
+    "y": 108,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 691,
+    "y": 110,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 572,
+    "y": 110,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "for_you",
+    "label": "For you",
+    "type": "tab",
+    "x": 10,
+    "y": 240,
+    "width": 248,
+    "height": 96
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 280,
+    "y": 271,
+    "width": 248,
+    "height": 96
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 550,
+    "y": 252,
+    "width": 248,
+    "height": 96
+   },
+   {
+    "id": "chats",
+    "label": "Chats",
+    "type": "tab",
+    "x": 820,
+    "y": 246,
+    "width": 248,
+    "height": 96
+   },
+   {
+    "id": "add_to_cart",
+    "label": "Add to cart",
+    "type": "button",
+    "x": 43,
+    "y": 1516,
+    "width": 993,
+    "height": 132
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_35",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "music",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 224,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 7,
+    "y": 1486,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 151,
+    "y": 1481,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 295,
+    "y": 1479,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 439,
+    "y": 1493,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 583,
+    "y": 1480,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   },
+   {
+    "id": "chats",
+    "label": "Chats",
+    "type": "tab",
+    "x": 7,
+    "y": 175,
+    "width": 345,
+    "height": 64
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 367,
+    "y": 165,
+    "width": 345,
+    "height": 64
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 36,
+    "y": 1007,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 180,
+    "y": 1007,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 324,
+    "y": 1007,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 468,
+    "y": 1007,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "continue",
+    "label": "Continue",
+    "type": "button",
+    "x": 28,
+    "y": 1276,
+    "width": 662,
+    "height": 88
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_36",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "transport",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 246,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 7,
+    "y": 1487,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 151,
+    "y": 1477,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 295,
+    "y": 1483,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 439,
+    "y": 1490,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 583,
+    "y": 1488,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 619,
+    "y": 78,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 540,
+    "y": 73,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 460,
+    "y": 80,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 7,
+    "y": 167,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "for_you",
+    "label": "For you",
+    "type": "tab",
+    "x": 187,
+    "y": 183,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "video",
+    "label": "Video",
+    "type": "tab",
+    "x": 367,
+    "y": 153,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "all",
+    "label": "All",
+    "type": "tab",
+    "x": 547,
+    "y": 169,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 36,
+    "y": 845,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 180,
+    "y": 845,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_37",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "video",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 314,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 10,
+    "y": 2224,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 370,
+    "y": 2232,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 730,
+    "y": 2222,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "new_post",
+    "label": "New post",
+    "type": "button",
+    "x": 814,
+    "y": 2056,
+    "width": 216,
+    "height": 144
+   },
+   {
+    "id": "continue",
+    "label": "Continue",
+    "type": "button",
+    "x": 43,
+    "y": 1481,
+    "width": 993,
+    "height": 132
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_38",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 408,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 11,
+    "y": 2364,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 247,
+    "y": 2368,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 483,
+    "y": 2364,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 719,
+    "y": 2369,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 954,
+    "y": 2362,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "new_page",
+    "label": "New page",
+    "type": "button",
+    "x": 966,
+    "y": 133,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 1013,
+    "y": 126,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 884,
+    "y": 105,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 754,
+    "y": 136,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 58,
+    "y": 1731,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 294,
+    "y": 1731,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 530,
+    "y": 1731,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 766,
+    "y": 1731,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "pay",
+    "label": "Pay",
+    "type": "button",
+    "x": 47,
+    "y": 1667,
+    "width": 1084,
+    "height": 140
+   },
+   {
+    "id": "details",
+    "label": "Details",
+    "type": "button",
+    "x": 47,
+    "y": 1475,
+    "width": 530,
+    "height": 127
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_39",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 354,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 10,
+    "y": 2224,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 226,
+    "y": 2236,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 442,
+    "y": 2226,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 658,
+    "y": 2228,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 874,
+    "y": 2226,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 928,
+    "y": 115,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 810,
+    "y": 127,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 1772,
+    "width": 993,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_40",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 358,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 11,
+    "y": 2369,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 404,
+    "y": 2360,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 797,
+    "y": 2359,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 1013,
+    "y": 115,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 884,
+    "y": 111,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "profile_2",
+    "label": "Profile",
+    "type": "icon",
+    "x": 754,
+    "y": 104,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 624,
+    "y": 113,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_41",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "messaging",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 357,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "type": "icon",
+    "x": 928,
+    "y": 102,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 810,
+    "y": 129,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 691,
+    "y": 117,
+    "width": 97,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_42",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 205,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 7,
+    "y": 1491,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 187,
+    "y": 1483,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 367,
+    "y": 1477,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 547,
+    "y": 1493,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "add",
+    "label": "Add",
+    "type": "button",
+    "x": 590,
+    "y": 97,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 619,
+    "y": 64,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "notifications_2",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 540,
+    "y": 64,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 460,
+    "y": 77,
+    "width": 64,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_43",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 222,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 7,
+    "y": 1492,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 247,
+    "y": 1487,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 487,
+    "y": 1483,
+    "width": 225,
+    "height": 88
+   },
+   {
+    "id": "new_page",
+    "label": "New page",
+    "type": "button",
+    "x": 567,
+    "y": 1273,
+    "width": 144,
+    "height": 96
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 36,
+    "y": 1119,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 180,
+    "y": 1119,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 324,
+    "y": 1119,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 468,
+    "y": 1119,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_44",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "transport",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 295,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 10,
+    "y": 2223,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 226,
+    "y": 2229,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "more",
+    "label": "More",
+    "type": "tab",
+    "x": 442,
+    "y": 2225,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 658,
+    "y": 2232,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 874,
+    "y": 2216,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "notifications_2",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 928,
+    "y": 109,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "icon",
+    "x": 810,
+    "y": 124,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 691,
+    "y": 130,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 572,
+    "y": 124,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "starred",
+    "label": "Starred",
+    "type": "tab",
+    "x": 10,
+    "y": 269,
+    "width": 518,
+    "height": 96
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 550,
+    "y": 262,
+    "width": 518,
+    "height": 96
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 54,
+    "y": 1856,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "upvote",
+    "label": "Upvote",
+    "type": "icon",
+    "x": 270,
+    "y": 1856,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "add_to_cart",
+    "label": "Add to cart",
+    "type": "button",
+    "x": 43,
+    "y": 1850,
+    "width": 993,
+    "height": 132
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_45",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 214,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 7,
+    "y": 1489,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 151,
+    "y": 1494,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 295,
+    "y": 1481,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 439,
+    "y": 1476,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 583,
+    "y": 1482,
+    "width": 129,
+    "height": 88
+   },
+   {
+    "id": "all",
+    "label": "All",
+    "type": "tab",
+    "x": 7,
+    "y": 169,
+    "width": 225,
+    "height": 64
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 247,
+    "y": 163,
+    "width": 225,
+    "height": 64
+   },
+   {
+    "id": "following",
+    "label": "Following",
+    "type": "tab",
+    "x": 487,
+    "y": 154,
+    "width": 225,
+    "height": 64
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 36,
+    "y": 1064,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 180,
+    "y": 1064,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 324,
+    "y": 1064,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 468,
+    "y": 1064,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "send_money",
+    "label": "Send money",
+    "type": "button",
+    "x": 28,
+    "y": 996,
+    "width": 662,
+    "height": 88
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_46",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "shopping",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 368,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 11,
+    "y": 2385,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 404,
+    "y": 2365,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 797,
+    "y": 2359,
+    "width": 369,
+    "height": 140
+   },
+   {
+    "id": "create",
+    "label": "Create",
+    "type": "button",
+    "x": 966,
+    "y": 164,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 1013,
+    "y": 140,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 884,
+    "y": 116,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_47",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "social",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 379,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 10,
+    "y": 2223,
+    "width": 248,
+    "height": 132
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 280,
+    "y": 2219,
+    "width": 248,
+    "height": 132
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 550,
+    "y": 2233,
+    "width": 248,
+    "height": 132
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 820,
+    "y": 2217,
+    "width": 248,
+    "height": 132
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 144,
+    "width": 756,
+    "height": 96
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 10,
+    "y": 262,
+    "width": 518,
+    "height": 96
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 550,
+    "y": 259,
+    "width": 518,
+    "height": 96
+   },
+   {
+    "id": "send_money",
+    "label": "Send money",
+    "type": "button",
+    "x": 43,
+    "y": 1630,
+    "width": 993,
+    "height": 132
+   },
+   {
+    "id": "add_money",
+    "label": "Add money",
+    "type": "button",
+    "x": 43,
+    "y": 1450,
+    "width": 486,
+    "height": 120
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_48",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 375,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "following",
+    "label": "Following",
+    "type": "tab",
+    "x": 10,
+    "y": 270,
+    "width": 518,
+    "height": 96
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 550,
+    "y": 234,
+    "width": 518,
+    "height": 96
+   },
+   {
+    "id": "upvote",
+    "label": "Upvote",
+    "type": "icon",
+    "x": 54,
+    "y": 1622,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 270,
+    "y": 1622,
+    "width": 162,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_49",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "email",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 305,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 10,
+    "y": 2224,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 370,
+    "y": 2219,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 730,
+    "y": 2213,
+    "width": 338,
+    "height": 132
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 928,
+    "y": 99,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 810,
+    "y": 112,
+    "width": 97,
+    "height": 96
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 144,
+    "width": 756,
+    "height": 96
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_50",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "music",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 401,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 11,
+    "y": 2378,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 306,
+    "y": 2365,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 601,
+    "y": 2386,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 896,
+    "y": 2357,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 1013,
+    "y": 132,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 884,
+    "y": 138,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "search_2",
+    "label": "Search",
+    "type": "input",
+    "x": 47,
+    "y": 153,
+    "width": 825,
+    "height": 102
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 11,
+    "y": 249,
+    "width": 369,
+    "height": 102
+   },
+   {
+    "id": "calls",
+    "label": "Calls",
+    "type": "tab",
+    "x": 404,
+    "y": 252,
+    "width": 369,
+    "height": 102
+   },
+   {
+    "id": "chats",
+    "label": "Chats",
+    "type": "tab",
+    "x": 797,
+    "y": 282,
+    "width": 369,
+    "height": 102
+   },
+   {
+    "id": "pay",
+    "label": "Pay",
+    "type": "button",
+    "x": 47,
+    "y": 2063,
+    "width": 1084,
+    "height": 140
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_51",
+  "screenshot_height": 2400,
+  "screenshot_width": 1080,
+  "app_category": "shopping",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 365,
+    "width": 1080,
+    "height": 1632
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 10,
+    "y": 2226,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 226,
+    "y": 2237,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 442,
+    "y": 2220,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 658,
+    "y": 2218,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "explore",
+    "label": "Explore",
+    "type": "tab",
+    "x": 874,
+    "y": 2236,
+    "width": 194,
+    "height": 132
+   },
+   {
+    "id": "new_post",
+    "label": "New post",
+    "type": "button",
+    "x": 885,
+    "y": 135,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 43,
+    "y": 1820,
+    "width": 993,
+    "height": 96
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 10,
+    "y": 255,
+    "width": 338,
+    "height": 96
+   },
+   {
+    "id": "friends",
+    "label": "Friends",
+    "type": "tab",
+    "x": 370,
+    "y": 271,
+    "width": 338,
+    "height": 96
+   },
+   {
+    "id": "video",
+    "label": "Video",
+    "type": "tab",
+    "x": 730,
+    "y": 241,
+    "width": 338,
+    "height": 96
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 54,
+    "y": 1556,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "bookmark",
+    "label": "Bookmark",
+    "type": "icon",
+    "x": 270,
+    "y": 1556,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 486,
+    "y": 1556,
+    "width": 162,
+    "height": 96
+   },
+   {
+    "id": "like",
+    "label": "Like",
+    "type": "icon",
+    "x": 702,
+    "y": 1556,
+    "width": 162,
+    "height": 96
+   }
+  ],
+  "labels": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_52",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 198,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 619,
+    "y": 78,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "more_options",
+    "label": "More options",
+    "type": "icon",
+    "x": 540,
+    "y": 82,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "input",
+    "x": 28,
+    "y": 96,
+    "width": 503,
+    "height": 64
+   },
+   {
+    "id": "send_money",
+    "label": "Send money",
+    "type": "button",
+    "x": 28,
+    "y": 1018,
+    "width": 662,
+    "height": 88
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_53",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "transport",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 392,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 11,
+    "y": 2364,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "activity",
+    "label": "Activity",
+    "type": "tab",
+    "x": 306,
+    "y": 2366,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "tab",
+    "x": 601,
+    "y": 2369,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 896,
+    "y": 2386,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 58,
+    "y": 1752,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 294,
+    "y": 1752,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 530,
+    "y": 1752,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 766,
+    "y": 1752,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "pay",
+    "label": "Pay",
+    "type": "button",
+    "x": 47,
+    "y": 1872,
+    "width": 1084,
+    "height": 140
+   },
+   {
+    "id": "withdraw",
+    "label": "Withdraw",
+    "type": "button",
+    "x": 47,
+    "y": 1681,
+    "width": 530,
+    "height": 127
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_54",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "transport",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 209,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 7,
+    "y": 1485,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 187,
+    "y": 1483,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 367,
+    "y": 1493,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "wallet",
+    "label": "Wallet",
+    "type": "tab",
+    "x": 547,
+    "y": 1480,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "new_page",
+    "label": "New page",
+    "type": "button",
+    "x": 528,
+    "y": 1371,
+    "width": 144,
+    "height": 96
+   },
+   {
+    "id": "archived",
+    "label": "Archived",
+    "type": "tab",
+    "x": 7,
+    "y": 168,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "chats",
+    "label": "Chats",
+    "type": "tab",
+    "x": 187,
+    "y": 180,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "all",
+    "label": "All",
+    "type": "tab",
+    "x": 367,
+    "y": 181,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "for_you",
+    "label": "For you",
+    "type": "tab",
+    "x": 547,
+    "y": 170,
+    "width": 165,
+    "height": 64
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 36,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 180,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "upvote",
+    "label": "Upvote",
+    "type": "icon",
+    "x": 324,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 468,
+    "y": 1073,
+    "width": 108,
+    "height": 64
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_55",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "maps",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 394,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 11,
+    "y": 2365,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "orders",
+    "label": "Orders",
+    "type": "tab",
+    "x": 247,
+    "y": 2380,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 483,
+    "y": 2361,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 719,
+    "y": 2358,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 954,
+    "y": 2383,
+    "width": 212,
+    "height": 140
+   },
+   {
+    "id": "compose",
+    "label": "Compose",
+    "type": "button",
+    "x": 919,
+    "y": 2082,
+    "width": 235,
+    "height": 153
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "icon",
+    "x": 1013,
+    "y": 115,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "messages_2",
+    "label": "Messages",
+    "type": "icon",
+    "x": 884,
+    "y": 115,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "notifications",
+    "label": "Notifications",
+    "type": "icon",
+    "x": 754,
+    "y": 128,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 624,
+    "y": 125,
+    "width": 106,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_56",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "messaging",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 405,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 11,
+    "y": 2370,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 306,
+    "y": 2370,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "tab",
+    "x": 601,
+    "y": 2378,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "saved",
+    "label": "Saved",
+    "type": "tab",
+    "x": 896,
+    "y": 2365,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "create",
+    "label": "Create",
+    "type": "button",
+    "x": 906,
+    "y": 2020,
+    "width": 235,
+    "height": 153
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 1013,
+    "y": 109,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 884,
+    "y": 113,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "profile_2",
+    "label": "Profile",
+    "type": "icon",
+    "x": 754,
+    "y": 107,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 58,
+    "y": 1424,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 294,
+    "y": 1424,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "reply",
+    "label": "Reply",
+    "type": "icon",
+    "x": 530,
+    "y": 1424,
+    "width": 176,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "app": "synthetic_57",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "productivity",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 343,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "updates",
+    "label": "Updates",
+    "type": "tab",
+    "x": 11,
+    "y": 2372,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "home",
+    "label": "Home",
+    "type": "tab",
+    "x": 306,
+    "y": 2359,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "account",
+    "label": "Account",
+    "type": "tab",
+    "x": 601,
+    "y": 2368,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "tab",
+    "x": 896,
+    "y": 2368,
+    "width": 271,
+    "height": 140
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 1013,
+    "y": 117,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "help",
+    "label": "Help",
+    "type": "icon",
+    "x": 884,
+    "y": 131,
+    "width": 106,
+    "height": 102
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_58",
+  "screenshot_height": 2556,
+  "screenshot_width": 1179,
+  "app_category": "banking",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 390,
+    "width": 1179,
+    "height": 1738
+   },
+   {
+    "id": "share",
+    "label": "Share",
+    "type": "icon",
+    "x": 1013,
+    "y": 133,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "profile",
+    "label": "Profile",
+    "type": "icon",
+    "x": 884,
+    "y": 110,
+    "width": 106,
+    "height": 102
+   },
+   {
+    "id": "comment",
+    "label": "Comment",
+    "type": "icon",
+    "x": 58,
+    "y": 1733,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "send",
+    "label": "Send",
+    "type": "icon",
+    "x": 294,
+    "y": 1733,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "save",
+    "label": "Save",
+    "type": "icon",
+    "x": 530,
+    "y": 1733,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "downvote",
+    "label": "Downvote",
+    "type": "icon",
+    "x": 766,
+    "y": 1733,
+    "width": 176,
+    "height": 102
+   },
+   {
+    "id": "add_to_cart",
+    "label": "Add to cart",
+    "type": "button",
+    "x": 47,
+    "y": 1540,
+    "width": 1084,
+    "height": 140
+   },
+   {
+    "id": "request",
+    "label": "Request",
+    "type": "button",
+    "x": 47,
+    "y": 1348,
+    "width": 530,
+    "height": 127
+   }
+  ],
+  "labels": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "app": "synthetic_59",
+  "screenshot_height": 1600,
+  "screenshot_width": 720,
+  "app_category": "shopping",
+  "elements": [
+   {
+    "id": "content",
+    "label": "Content",
+    "type": "list",
+    "x": 0,
+    "y": 255,
+    "width": 720,
+    "height": 1088
+   },
+   {
+    "id": "feed",
+    "label": "Feed",
+    "type": "tab",
+    "x": 7,
+    "y": 1489,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "messages",
+    "label": "Messages",
+    "type": "tab",
+    "x": 187,
+    "y": 1477,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "inbox",
+    "label": "Inbox",
+    "type": "tab",
+    "x": 367,
+    "y": 1477,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "settings",
+    "label": "Settings",
+    "type": "tab",
+    "x": 547,
+    "y": 1478,
+    "width": 165,
+    "height": 88
+   },
+   {
+    "id": "cast",
+    "label": "Cast",
+    "type": "icon",
+    "x": 619,
+    "y": 67,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "type": "icon",
+    "x": 540,
+    "y": 69,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "messages_2",
+    "label": "Messages",
+    "type": "icon",
+    "x": 460,
+    "y": 70,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "cart",
+    "label": "Cart",
+    "type": "icon",
+    "x": 381,
+    "y": 64,
+    "width": 64,
+    "height": 64
+   },
+   {
+    "id": "send_money",
+    "label": "Send money",
+    "type": "button",
+    "x": 28,
+    "y": 1139,
+    "width": 662,
+    "height": 88
+   },
+   {
+    "id": "request",
+    "label": "Request",
+    "type": "button",
+    "x": 28,
+    "y": 1019,
+    "width": 324,
+    "height": 80
+   }
+  ],
+  "labels": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ }
+]
