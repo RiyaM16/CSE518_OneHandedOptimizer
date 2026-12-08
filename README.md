@@ -1,7 +1,7 @@
 # One-Handed Optimizer with ML Priority Prediction
 ## CSE 518
 
-Name - Riya Ramchandran menon
+Name - Riya Ramchandran Menon
 
 SBU ID - 117497168
 
